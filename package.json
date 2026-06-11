@@ -1,0 +1,16 @@
+{
+  "name": "ai-reel-automation-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @shorts/web",
+    "dev:web": "npm run dev -w @shorts/web",
+    "dev:worker": "npm run dev -w @shorts/worker",
+    "build": "npm run build -w @shorts/web && npm run build -w @shorts/worker",
+    "lint": "npm run lint -w @shorts/web"
+  }
+}
+

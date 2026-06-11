@@ -1,0 +1,11 @@
+import { redirect } from "next/navigation";
+
+export default async function ProjectAssetsRedirectPage({
+  params
+}: {
+  params: Promise<{ projectId: string }>;
+}) {
+  const { projectId } = await params;
+  redirect(`/dashboard/projects/${projectId}/assets`);
+}
+

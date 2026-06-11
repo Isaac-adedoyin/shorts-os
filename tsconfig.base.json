@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "baseUrl": ".",
+    "paths": {
+      "@shorts/shared/*": ["packages/shared/src/*"],
+      "@shorts/shared": ["packages/shared/src/index.ts"],
+      "@shorts/supabase": ["packages/supabase/src/index.ts"],
+      "@shorts/supabase/browser": ["packages/supabase/src/browser.ts"],
+      "@shorts/supabase/server": ["packages/supabase/src/server.ts"],
+      "@shorts/supabase/admin": ["packages/supabase/src/admin.ts"],
+      "@shorts/ai-engine": ["packages/ai-engine/src/index.ts"],
+      "@shorts/local-store": ["packages/local-store/src/index.ts"],
+      "@shorts/render-queue": ["packages/render-queue/src/index.ts"],
+      "@shorts/render-queue/enqueue": ["packages/render-queue/src/enqueue.ts"],
+      "@shorts/render-queue/worker": ["packages/render-queue/src/worker.ts"],
+      "@shorts/video-engine": ["packages/video-engine/src/index.ts"]
+    }
+  }
+}

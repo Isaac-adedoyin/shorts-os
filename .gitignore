@@ -1,0 +1,10 @@
+.next
+node_modules
+dist
+.env
+.env.local
+apps/web/.next
+apps/worker/dist
+tmp
+.generated
+.remotion-bin

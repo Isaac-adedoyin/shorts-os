@@ -1,0 +1,13 @@
+{
+  "name": "@shorts/render-queue",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@shorts/ai-engine": "*",
+    "@shorts/local-store": "*",
+    "@shorts/shared": "*",
+    "@shorts/supabase": "*",
+    "@shorts/video-engine": "*"
+  }
+}
