@@ -1,7 +1,7 @@
 .next
 node_modules
 dist
-.env
+.env*
 .env.local
 apps/web/.next
 apps/worker/dist

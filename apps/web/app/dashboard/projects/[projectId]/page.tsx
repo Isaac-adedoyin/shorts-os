@@ -1,6 +1,7 @@
 import { getProject, listAssets, listReels } from "@shorts/local-store";
-import { Badge, Card } from "../../../../components/ui";
-import { ProjectEditor } from "../../../../components/project-editor";
+import { Badge, nicheBadgeVariant } from "../../../../components/ui/badge";
+import { TabBar } from "../../../../components/ui/tabs";
+import { ProjectEditor } from "../../../../components/projects/project-editor";
 
 export const dynamic = "force-dynamic";
 
@@ -15,47 +16,80 @@ export default async function ProjectOverviewPage({
     listAssets(projectId),
     listReels(projectId)
   ]);
-  const assetCount = assets.length;
-  const reelCount = reels.length;
+
+  const tabs = [
+    { href: `/dashboard/projects/${projectId}`, label: "Overview" },
+    { href: `/dashboard/projects/${projectId}/assets`, label: "Assets" },
+    { href: `/dashboard/projects/${projectId}/generate`, label: "Generate" },
+    { href: `/dashboard/projects/${projectId}/reels`, label: "Renders" },
+  ];
+
+  const completedReels = reels.filter((r) => r.status === "completed").length;
 
   return (
     <>
-      <section className="glass rounded-[28px] p-8">
-        <div className="flex flex-wrap items-center gap-3">
-          <Badge>{project?.niche ?? "Project"}</Badge>
-          <Badge>{project?.target_audience ?? "Audience not set"}</Badge>
+      {/* Project header */}
+      <div style={{ marginBottom: "24px" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "10px" }}>
+          <Badge variant={nicheBadgeVariant(project?.niche)}>
+            {project?.niche ?? "General"}
+          </Badge>
+          {project?.target_audience && (
+            <Badge variant="default">{project.target_audience}</Badge>
+          )}
         </div>
-        <h1 className="mt-4 text-4xl font-semibold">{project?.name}</h1>
-        <p className="mt-3 max-w-3xl text-sm leading-7 text-slate-400">{project?.description}</p>
-      </section>
-      <div className="grid gap-4 md:grid-cols-3">
-        <Card>
-          <p className="text-sm text-slate-400">Assets</p>
-          <p className="mt-3 text-4xl font-semibold">{assetCount ?? 0}</p>
-        </Card>
-        <Card>
-          <p className="text-sm text-slate-400">Reels</p>
-          <p className="mt-3 text-4xl font-semibold">{reelCount ?? 0}</p>
-        </Card>
-        <Card>
-          <p className="text-sm text-slate-400">Brand tone</p>
-          <p className="mt-3 text-lg font-medium">{project?.brand_tone ?? "Not set"}</p>
-        </Card>
+        <h1 className="page-title" style={{ marginBottom: "6px" }}>{project?.name ?? "Project"}</h1>
+        <p style={{ fontSize: "14px", color: "var(--text-faint)", maxWidth: "600px", lineHeight: 1.7 }}>
+          {project?.description}
+        </p>
       </div>
-      <div className="grid gap-4 md:grid-cols-3">
-        <a href={`/dashboard/projects/${projectId}/assets`} className="glass rounded-2xl p-5 text-sm text-slate-100">
-          Open media library
-        </a>
-        <a href={`/dashboard/projects/${projectId}/generate`} className="glass rounded-2xl p-5 text-sm text-slate-100">
-          Generate automated reel
-        </a>
-        <a href={`/dashboard/projects/${projectId}/reels`} className="glass rounded-2xl p-5 text-sm text-slate-100">
-          View reel history
-        </a>
-        <a href={`/preview/${projectId}`} className="glass rounded-2xl p-5 text-sm text-slate-100 md:col-span-3">
-          Open phone preview
-        </a>
+
+      {/* Stat chips */}
+      <div className="stat-row">
+        <div className="stat-chip">
+          <span className="stat-chip-value">{assets.length}</span>
+          <span className="stat-chip-label">Assets</span>
+        </div>
+        <div className="stat-chip">
+          <span className="stat-chip-value">{reels.length}</span>
+          <span className="stat-chip-label">Renders</span>
+        </div>
+        <div className="stat-chip">
+          <span className="stat-chip-value">{completedReels}</span>
+          <span className="stat-chip-label">Completed</span>
+        </div>
+        {project?.brand_tone && (
+          <div className="stat-chip" style={{ flex: 1, minWidth: "180px" }}>
+            <span style={{ fontSize: "14px", fontWeight: 600, color: "var(--text)" }}>{project.brand_tone}</span>
+            <span className="stat-chip-label">Brand tone</span>
+          </div>
+        )}
       </div>
+
+      {/* Tab bar */}
+      <TabBar tabs={tabs} activeHref={`/dashboard/projects/${projectId}`} />
+
+      {/* Quick action cards */}
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))", gap: "12px", marginBottom: "32px" }}>
+        {[
+          { href: `/dashboard/projects/${projectId}/assets`, label: "Media Library", desc: "Upload & manage project assets", icon: "🖼️" },
+          { href: `/dashboard/projects/${projectId}/generate`, label: "Generate Reel", desc: "Create an automated video", icon: "⚡" },
+          { href: `/dashboard/projects/${projectId}/reels`, label: "View Renders", desc: "Browse completed & queued jobs", icon: "🎬" },
+          { href: `/preview/${projectId}`, label: "Phone Preview", desc: "Live mobile preview of the feed", icon: "📱" },
+        ].map((action) => (
+          <a
+            key={action.href}
+            href={action.href}
+            className="action-card"
+          >
+            <span style={{ fontSize: "22px", marginBottom: "10px", display: "block" }}>{action.icon}</span>
+            <p style={{ fontSize: "14px", fontWeight: 600, color: "var(--text)", marginBottom: "4px" }}>{action.label}</p>
+            <p style={{ fontSize: "12px", color: "var(--text-faint)" }}>{action.desc}</p>
+          </a>
+        ))}
+      </div>
+
+      {/* Project editor */}
       {project ? <ProjectEditor project={project} /> : null}
     </>
   );

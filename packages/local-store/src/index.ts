@@ -151,10 +151,23 @@ async function ensureWorkspace() {
   }
 }
 
+let cachedDb: LocalDatabase | null = null;
+let lastReadTime = 0;
+
 async function readDatabase() {
   await ensureWorkspace();
+  
+  const stat = await fs.stat(dbPath).catch(() => null);
+  const mtimeMs = stat?.mtimeMs ?? 0;
+
+  if (cachedDb && mtimeMs <= lastReadTime) {
+    return cachedDb;
+  }
+
   const raw = await fs.readFile(dbPath, "utf8");
-  return JSON.parse(raw) as LocalDatabase;
+  cachedDb = JSON.parse(raw) as LocalDatabase;
+  lastReadTime = mtimeMs || Date.now();
+  return cachedDb;
 }
 
 async function writeDatabase(db: LocalDatabase) {
@@ -162,6 +175,10 @@ async function writeDatabase(db: LocalDatabase) {
   const tempPath = `${dbPath}.${process.pid}.${Date.now()}.tmp`;
   await fs.writeFile(tempPath, JSON.stringify(db, null, 2), "utf8");
   await fs.rename(tempPath, dbPath);
+  
+  cachedDb = db;
+  const stat = await fs.stat(dbPath).catch(() => null);
+  lastReadTime = stat?.mtimeMs ?? Date.now();
 }
 
 function sortByNewest<T extends { created_at: string }>(items: T[]) {
@@ -366,9 +383,9 @@ export async function listAssetCategories(projectId: string) {
     .sort((a, b) => a.sort_order - b.sort_order);
 }
 
-export async function listAssets(projectId: string) {
+export async function listAssets(projectId?: string) {
   const db = await readDatabase();
-  return sortByNewest(db.assets.filter((asset) => asset.project_id === projectId));
+  return sortByNewest(projectId ? db.assets.filter((asset) => asset.project_id === projectId) : db.assets);
 }
 
 export async function getAsset(assetId: string) {
@@ -501,9 +518,9 @@ export async function createGeneratedScript(input: {
   return script;
 }
 
-export async function listReels(projectId: string) {
+export async function listReels(projectId?: string) {
   const db = await readDatabase();
-  return sortByNewest(db.reels.filter((reel) => reel.project_id === projectId));
+  return sortByNewest(projectId ? db.reels.filter((reel) => reel.project_id === projectId) : db.reels);
 }
 
 export async function getReel(reelId: string) {
@@ -545,9 +562,9 @@ export async function updateReel(
   return reel;
 }
 
-export async function listRenderJobs(projectId: string) {
+export async function listRenderJobs(projectId?: string) {
   const db = await readDatabase();
-  return sortByNewest(db.renderJobs.filter((job) => job.project_id === projectId));
+  return sortByNewest(projectId ? db.renderJobs.filter((job) => job.project_id === projectId) : db.renderJobs);
 }
 
 export async function getRenderJob(jobId: string) {

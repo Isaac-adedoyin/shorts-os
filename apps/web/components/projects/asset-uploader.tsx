@@ -3,7 +3,9 @@
 import type { AssetCategoryRecord } from "@shorts/shared";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { Button, Card, Input } from "./ui";
+import { Button } from "../ui/button";
+import { Card } from "../ui/card";
+import { Input } from "../ui/input";
 
 type Props = {
   projectId: string;

@@ -1,15 +1,10 @@
 import { getProject, listAssets, listGeneratedScripts, listHooks, listReels } from "@shorts/local-store";
-import { ReelGenerator } from "../../../components/reel-generator";
-import { Badge } from "../../../components/ui";
+import { ReelGenerator } from "../../../components/projects/reel-generator";
+import { Badge, nicheBadgeVariant, statusBadgeVariant } from "../../../components/ui/badge";
+import { Card } from "../../../components/ui/card";
 import { formatDate } from "../../../lib/utils";
 
 export const dynamic = "force-dynamic";
-
-function statusTone(status: string) {
-  if (status === "completed") return "bg-emerald-400/15 text-emerald-200 border-emerald-300/20";
-  if (status === "failed") return "bg-rose-400/15 text-rose-200 border-rose-300/20";
-  return "bg-sky-400/15 text-sky-200 border-sky-300/20";
-}
 
 export default async function PhonePreviewPage({
   params
@@ -27,9 +22,9 @@ export default async function PhonePreviewPage({
 
   if (!project) {
     return (
-      <div className="phone-preview-wrap">
+      <div style={{ display: "grid", placeItems: "center", minHeight: "100vh", padding: "32px 20px" }}>
         <div className="phone-frame">
-          <div className="phone-screen flex items-center justify-center p-8 text-center text-slate-300">
+          <div className="phone-screen" style={{ display: "flex", alignItems: "center", justifyContent: "center", color: "var(--text-muted)", fontSize: "14px" }}>
             Project not found.
           </div>
         </div>
@@ -40,8 +35,10 @@ export default async function PhonePreviewPage({
   const latestReel = reels[0] ?? null;
 
   return (
-    <div className="phone-preview-wrap">
-      <div className="phone-frame">
+    <div style={{ display: "flex", gap: "40px", alignItems: "flex-start", padding: "28px 32px", minHeight: "100vh" }}>
+
+      {/* Phone frame */}
+      <div className="phone-frame" style={{ flexShrink: 0 }}>
         <div className="phone-screen">
           <div className="phone-statusbar">
             <span>9:41</span>
@@ -49,52 +46,55 @@ export default async function PhonePreviewPage({
           </div>
 
           <div className="phone-scroll">
+            {/* Hero section */}
             <section className="phone-hero">
-              <div className="flex items-center justify-between gap-3">
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px" }}>
                 <div>
-                  <p className="text-[11px] uppercase tracking-[0.28em] text-sky-200/70">Shorts OS</p>
-                  <h1 className="mt-2 text-2xl font-semibold leading-tight">{project.name}</h1>
+                  <p style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.28em", color: "rgba(165,180,252,0.7)", marginBottom: "6px" }}>
+                    Shorts OS
+                  </p>
+                  <h1 style={{ fontSize: "20px", fontWeight: 700, lineHeight: 1.25 }}>{project.name}</h1>
                 </div>
                 <div className="phone-avatar">AI</div>
               </div>
-              <p className="mt-3 text-sm leading-6 text-slate-300">{project.description ?? "No project description yet."}</p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                <Badge>{project.niche ?? "General"}</Badge>
-                <Badge>{project.target_audience ?? "Audience"}</Badge>
+              <p style={{ marginTop: "10px", fontSize: "13px", lineHeight: 1.6, color: "var(--text-muted)" }}>
+                {project.description ?? "No project description yet."}
+              </p>
+              <div style={{ marginTop: "12px", display: "flex", flexWrap: "wrap", gap: "6px" }}>
+                <Badge variant={nicheBadgeVariant(project.niche)} style={{ fontSize: "10px" }}>{project.niche ?? "General"}</Badge>
+                <Badge variant="default" style={{ fontSize: "10px" }}>{project.target_audience ?? "Audience"}</Badge>
               </div>
             </section>
 
+            {/* Latest reel */}
             <section className="phone-section">
               <div className="phone-card">
-                <div className="flex items-start justify-between gap-4">
+                <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "12px" }}>
                   <div>
-                    <p className="text-xs uppercase tracking-[0.18em] text-slate-400">Latest output</p>
-                    <h2 className="mt-2 text-lg font-semibold">{latestReel?.title ?? "No reel yet"}</h2>
-                    <p className="mt-1 text-sm text-slate-400">
-                      {latestReel ? `Updated ${formatDate(latestReel.created_at)}` : "Generate a reel to populate the preview feed."}
+                    <p style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.18em", color: "var(--text-faint)" }}>Latest output</p>
+                    <h2 style={{ marginTop: "6px", fontSize: "15px", fontWeight: 600 }}>{latestReel?.title ?? "No reel yet"}</h2>
+                    <p style={{ marginTop: "4px", fontSize: "12px", color: "var(--text-faint)" }}>
+                      {latestReel ? `Updated ${formatDate(latestReel.created_at)}` : "Generate a reel to populate the preview."}
                     </p>
                   </div>
-                  {latestReel ? (
-                    <div className={`rounded-full border px-3 py-1 text-xs font-semibold ${statusTone(latestReel.status)}`}>
+                  {latestReel && (
+                    <Badge variant={statusBadgeVariant(latestReel.status)} style={{ fontSize: "10px" }}>
                       {latestReel.status}
-                    </div>
-                  ) : null}
+                    </Badge>
+                  )}
                 </div>
-                {latestReel?.output_url ? (
-                  <a href={latestReel.output_url} className="phone-cta mt-4 inline-flex">
+                {latestReel?.output_url && (
+                  <a href={latestReel.output_url} className="phone-cta" style={{ display: "inline-flex", marginTop: "12px" }}>
                     Download latest MP4
                   </a>
-                ) : null}
+                )}
               </div>
             </section>
 
-            <section className="phone-section">
-              <ReelGenerator projectId={projectId} />
-            </section>
-
+            {/* Asset strip */}
             <section className="phone-section">
               <div className="phone-section-head">
-                <h3>Asset strip</h3>
+                <h3>Assets</h3>
                 <span>{assets.length} loaded</span>
               </div>
               <div className="phone-asset-strip">
@@ -103,97 +103,124 @@ export default async function PhonePreviewPage({
                     const isImage = asset.mime_type?.startsWith("image/");
                     const isVideo = asset.mime_type?.startsWith("video/");
                     return (
-                      <div key={asset.id} className="phone-asset-tile">
+                      <div key={asset.id}>
                         <div className="phone-asset-media">
                           {isImage ? (
                             // eslint-disable-next-line @next/next/no-img-element
-                            <img src={asset.public_url ?? `/api/assets/${asset.id}`} alt={asset.name} className="h-full w-full object-cover" />
+                            <img src={asset.public_url ?? `/api/assets/${asset.id}`} alt={asset.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                           ) : isVideo ? (
-                            <video src={asset.public_url ?? `/api/assets/${asset.id}`} className="h-full w-full object-cover" />
+                            <video src={asset.public_url ?? `/api/assets/${asset.id}`} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                           ) : (
-                            <div className="flex h-full items-center justify-center text-xs text-slate-500">{asset.name}</div>
+                            <div style={{ display: "flex", height: "100%", alignItems: "center", justifyContent: "center", fontSize: "11px", color: "var(--text-faint)" }}>
+                              {asset.name}
+                            </div>
                           )}
                         </div>
-                        <p className="mt-2 truncate text-xs text-slate-300">{asset.name}</p>
+                        <p style={{ marginTop: "6px", fontSize: "11px", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", color: "var(--text-muted)" }}>
+                          {asset.name}
+                        </p>
                       </div>
                     );
                   })
                 ) : (
-                  <div className="phone-card text-sm text-slate-400">Upload assets to see the mobile feed populate.</div>
+                  <div className="phone-card" style={{ fontSize: "12px", color: "var(--text-faint)" }}>Upload assets to see them here.</div>
                 )}
               </div>
             </section>
 
+            {/* Hooks */}
             <section className="phone-section">
               <div className="phone-section-head">
                 <h3>Hooks</h3>
                 <span>randomized</span>
               </div>
-              <div className="space-y-3">
+              <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                 {hooks.length ? (
                   hooks.map((hook, index) => (
                     <div key={hook.id} className="phone-card">
-                      <p className="text-[11px] uppercase tracking-[0.18em] text-slate-500">Hook {index + 1}</p>
-                      <p className="mt-2 text-sm leading-6 text-slate-100">{hook.content}</p>
+                      <p style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.18em", color: "var(--text-faint)", marginBottom: "6px" }}>Hook {index + 1}</p>
+                      <p style={{ fontSize: "12px", lineHeight: 1.6, color: "var(--text)" }}>{hook.content}</p>
                     </div>
                   ))
                 ) : (
-                  <div className="phone-card text-sm text-slate-400">No hooks yet.</div>
+                  <div className="phone-card" style={{ fontSize: "12px", color: "var(--text-faint)" }}>No hooks yet.</div>
                 )}
               </div>
             </section>
 
+            {/* Scripts */}
             <section className="phone-section">
               <div className="phone-section-head">
                 <h3>Script beats</h3>
                 <span>latest</span>
               </div>
-              <div className="space-y-3">
+              <div style={{ display: "flex", flexDirection: "column", gap: "8px", paddingBottom: "24px" }}>
                 {scripts.length ? (
                   scripts.map((script) => (
                     <div key={script.id} className="phone-card">
-                      <p className="text-sm font-semibold text-slate-100">{script.title}</p>
-                      <p className="mt-2 text-sm leading-6 text-slate-300">{script.script_text}</p>
+                      <p style={{ fontSize: "13px", fontWeight: 600, marginBottom: "6px" }}>{script.title}</p>
+                      <p style={{ fontSize: "12px", lineHeight: 1.7, color: "var(--text-muted)" }}>{script.script_text}</p>
                     </div>
                   ))
                 ) : (
-                  <div className="phone-card text-sm text-slate-400">No scripts yet.</div>
-                )}
-              </div>
-            </section>
-
-            <section className="phone-section pb-8">
-              <div className="phone-section-head">
-                <h3>Recent renders</h3>
-                <span>{reels.length}</span>
-              </div>
-              <div className="space-y-3">
-                {reels.length ? (
-                  reels.map((reel) => (
-                    <div key={reel.id} className="phone-card">
-                      <div className="flex items-center justify-between gap-3">
-                        <div>
-                          <p className="text-sm font-semibold text-slate-100">{reel.title ?? "Untitled reel"}</p>
-                          <p className="mt-1 text-xs text-slate-500">{formatDate(reel.created_at)}</p>
-                        </div>
-                        <div className={`rounded-full border px-3 py-1 text-[11px] font-semibold ${statusTone(reel.status)}`}>
-                          {reel.status}
-                        </div>
-                      </div>
-                      {reel.output_url ? (
-                        <a href={reel.output_url} className="mt-3 inline-flex text-sm font-medium text-sky-300">
-                          Open render
-                        </a>
-                      ) : null}
-                    </div>
-                  ))
-                ) : (
-                  <div className="phone-card text-sm text-slate-400">No renders yet.</div>
+                  <div className="phone-card" style={{ fontSize: "12px", color: "var(--text-faint)" }}>No scripts yet.</div>
                 )}
               </div>
             </section>
           </div>
         </div>
+      </div>
+
+      {/* Right panel — generator + back link */}
+      <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "16px", paddingTop: "8px", minWidth: 0 }}>
+        <a
+          href={`/dashboard/projects/${projectId}`}
+          style={{ display: "inline-flex", alignItems: "center", gap: "6px", fontSize: "13px", color: "var(--text-faint)", marginBottom: "4px" }}
+        >
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12" /><polyline points="12 19 5 12 12 5" />
+          </svg>
+          Back to {project.name}
+        </a>
+
+        <div>
+          <h2 style={{ fontSize: "20px", fontWeight: 700, marginBottom: "4px" }}>Phone Preview</h2>
+          <p style={{ fontSize: "13px", color: "var(--text-faint)" }}>Live preview of the mobile feed.</p>
+        </div>
+
+        <Card variant="accent">
+          <h3 style={{ fontSize: "14px", fontWeight: 700, marginBottom: "16px" }}>Generate Reel</h3>
+          <ReelGenerator projectId={projectId} />
+        </Card>
+
+        {/* Recent renders */}
+        {reels.length > 0 && (
+          <Card>
+            <h3 style={{ fontSize: "14px", fontWeight: 700, marginBottom: "14px" }}>Recent Renders</h3>
+            <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+              {reels.map((reel) => (
+                <div key={reel.id} style={{
+                  display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px",
+                  padding: "10px 12px", borderRadius: "10px",
+                  background: "rgba(255,255,255,0.03)", border: "1px solid var(--border)"
+                }}>
+                  <div style={{ minWidth: 0 }}>
+                    <p style={{ fontSize: "12px", fontWeight: 600, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                      {reel.title ?? "Untitled reel"}
+                    </p>
+                    <p style={{ fontSize: "11px", color: "var(--text-faint)", marginTop: "2px" }}>{formatDate(reel.created_at)}</p>
+                  </div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "8px", flexShrink: 0 }}>
+                    <Badge variant={statusBadgeVariant(reel.status)} style={{ fontSize: "10px" }}>{reel.status}</Badge>
+                    {reel.output_url && (
+                      <a href={reel.output_url} style={{ fontSize: "12px", color: "var(--indigo)", fontWeight: 600 }}>↓</a>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </Card>
+        )}
       </div>
     </div>
   );
