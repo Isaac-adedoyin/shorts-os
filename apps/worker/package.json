@@ -2,7 +2,7 @@
   "name": "@shorts/worker",
   "private": true,
   "scripts": {
-    "dev": "tsx watch src/index.ts",
+    "dev": "node --import tsx --env-file=.env --watch src/index.ts",
     "build": "tsc --project tsconfig.json"
   },
   "dependencies": {
