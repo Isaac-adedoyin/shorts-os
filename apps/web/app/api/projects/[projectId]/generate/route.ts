@@ -73,7 +73,7 @@ export async function POST(
   if (queueMode === "inline") {
     const workspaceRoot = getWorkspaceRoot();
     try {
-      await execFileAsync("script", ["-q", "/dev/null", process.execPath, "--import", "tsx", path.join(workspaceRoot, "apps/worker/src/process-job.ts"), job.id], {
+      await execFileAsync(process.execPath, ["--import", "tsx", path.join(workspaceRoot, "apps/worker/src/process-job.ts"), job.id], {
         cwd: workspaceRoot,
         env: process.env
       });

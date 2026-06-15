@@ -15,8 +15,10 @@ export async function GET(
     return NextResponse.json({ error: "Asset not found." }, { status: 404 });
   }
 
-  if (asset.public_url?.startsWith("http://") || asset.public_url?.startsWith("https://")) {
-    return NextResponse.redirect(asset.public_url);
+  if (asset.public_url && !asset.public_url.includes(`/api/assets/${assetId}`)) {
+    if (asset.public_url.startsWith("http://") || asset.public_url.startsWith("https://")) {
+      return NextResponse.redirect(asset.public_url);
+    }
   }
 
   try {

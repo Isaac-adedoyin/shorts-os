@@ -15,7 +15,7 @@ export default async function SettingsPage() {
   const { user } = await requireUser();
 
   const checks: Array<{ label: string; ok?: boolean; value?: string }> = [
-    { label: "OpenAI API Key", ok: !!process.env.OPENAI_API_KEY },
+    { label: "Gemini API Key", ok: !!(process.env.GOOGLE_API_KEY || process.env.GEMINI_API_KEY) },
     { label: "Chrome executable", ok: !!process.env.CHROME_EXECUTABLE },
     { label: "Queue mode", value: process.env.QUEUE_MODE ?? "inline" },
     { label: "Cloudinary cloud", ok: !!process.env.CLOUDINARY_CLOUD_NAME },

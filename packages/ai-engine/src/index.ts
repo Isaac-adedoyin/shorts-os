@@ -1,45 +1,61 @@
 import type { ProjectRecord } from "@shorts/shared";
-import OpenAI from "openai";
+import { GoogleGenerativeAI } from "@google/generative-ai";
 import { buildCtaPrompt, buildHookPrompt, buildScriptPrompt } from "./prompts";
 
 type HookCandidate = { text: string; score: number };
-type ScriptResult = { title: string; script: string; scenes: string[] };
+type ScriptResult = { 
+  title: string; 
+  script: string; 
+  scenes: Array<{ text: string; visual_suggestion: string }> 
+};
 
-let client: OpenAI | null = null;
+let genAI: GoogleGenerativeAI | null = null;
 
 function getClient() {
-  if (!process.env.OPENAI_API_KEY) {
+  const apiKey = process.env.GOOGLE_API_KEY || process.env.GEMINI_API_KEY;
+  if (!apiKey) {
     return null;
   }
 
-  if (!client) {
-    client = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
+  if (!genAI) {
+    genAI = new GoogleGenerativeAI(apiKey);
   }
 
-  return client;
+  return genAI;
 }
 
 function parseJson<T>(value: string, fallback: T): T {
   try {
-    return JSON.parse(value) as T;
+    // Remove markdown code blocks if present
+    const cleanJson = value.replace(/```json/g, "").replace(/```/g, "").trim();
+    return JSON.parse(cleanJson) as T;
   } catch {
     return fallback;
   }
 }
 
 async function generateJson(prompt: string) {
-  const openai = getClient();
+  const ai = getClient();
 
-  if (!openai) {
+  if (!ai) {
     return null;
   }
 
-  const response = await openai.responses.create({
-    model: process.env.OPENAI_MODEL ?? "gpt-5.1-mini",
-    input: prompt
+  const model = ai.getGenerativeModel({
+    model: process.env.GEMINI_MODEL ?? "gemini-2.0-flash",
+    generationConfig: {
+      responseMimeType: "application/json",
+    },
   });
 
-  return response.output_text;
+  try {
+    const result = await model.generateContent(prompt);
+    const response = await result.response;
+    return response.text();
+  } catch (error) {
+    console.error("Gemini Generation Error:", error);
+    return null;
+  }
 }
 
 export async function generateHooks(project: ProjectRecord, angle: string): Promise<HookCandidate[]> {
@@ -66,11 +82,12 @@ export async function generateScript(
 ): Promise<ScriptResult> {
   const fallback = {
     title: `${project.name} ${angle} reel`,
-    script: `${hook} Start with the pain point, show the product in action, explain the shift, and close with a direct invitation.`,
+    script: `${hook}. This is a problem we solve every day at ${project.name}. Let's change how you handle ${angle.toLowerCase()}.`,
     scenes: [
-      hook,
-      `Show the product solving ${angle.toLowerCase()} quickly with real screens.`,
-      `Close with a benefit-driven CTA that matches ${project.name}.`
+      { text: hook, visual_suggestion: "Intense close-up related to the hook" },
+      { text: `Most people struggle with ${angle.toLowerCase()}, but it doesn't have to be hard.`, visual_suggestion: "Person looking confused or overwhelmed" },
+      { text: `With ${project.name}, we've built the ultimate solution for ${project.target_audience ?? "you"}.`, visual_suggestion: "Fast montage of the product UI" },
+      { text: `Click the link to get started today.`, visual_suggestion: "Direct call to action screen" }
     ]
   };
 

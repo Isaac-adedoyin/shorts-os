@@ -1,0 +1,272 @@
+{
+  "projects": [
+    {
+      "id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "owner_id": "11111111-1111-1111-1111-111111111111",
+      "name": "Sync ",
+      "description": "A robotic advert",
+      "niche": "AI bot",
+      "target_audience": "Founder,",
+      "brand_tone": "Sharp",
+      "cta_preferences": [
+        "Download app"
+      ],
+      "slug": "sync",
+      "created_at": "2026-06-15T09:10:58.002Z",
+      "updated_at": "2026-06-15T09:22:06.942Z"
+    }
+  ],
+  "assetCategories": [
+    {
+      "id": "b3d892d7-28d5-494d-b817-b9ac7ed88402",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "name": "Screenshots",
+      "slug": "screenshots",
+      "system_key": "screenshots",
+      "sort_order": 1,
+      "created_at": "2026-06-15T09:10:58.002Z"
+    },
+    {
+      "id": "cd6cce3b-d139-44b4-82cc-b5f7a80d31be",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "name": "Videos",
+      "slug": "videos",
+      "system_key": "videos",
+      "sort_order": 2,
+      "created_at": "2026-06-15T09:10:58.002Z"
+    },
+    {
+      "id": "239450d4-0511-40d8-86aa-7a2945115973",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "name": "Branding",
+      "slug": "branding",
+      "system_key": "branding",
+      "sort_order": 3,
+      "created_at": "2026-06-15T09:10:58.002Z"
+    },
+    {
+      "id": "2f4e9282-9684-4cb3-ba47-047f53a2452d",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "name": "Creator Assets",
+      "slug": "creator-assets",
+      "system_key": "creator_assets",
+      "sort_order": 4,
+      "created_at": "2026-06-15T09:10:58.002Z"
+    },
+    {
+      "id": "defd7cc0-2e35-47d1-8129-568f9d0d6f9f",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "name": "Marketing Assets",
+      "slug": "marketing-assets",
+      "system_key": "marketing_assets",
+      "sort_order": 5,
+      "created_at": "2026-06-15T09:10:58.002Z"
+    }
+  ],
+  "assets": [],
+  "hooks": [
+    {
+      "id": "e5347695-e4dc-4bd3-ad29-98379156de99",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "content": "The startup life trick Founder, keeps missing",
+      "score": 0.84,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T09:31:35.426Z"
+    },
+    {
+      "id": "bbf8b922-9080-43b0-a3ef-c7a8dbc890eb",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "content": "This is how Sync  makes startup life feel effortless",
+      "score": 0.8,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T09:31:35.426Z"
+    },
+    {
+      "id": "d1a5681c-b9a6-47f0-ab41-6319f95ee8fd",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "content": "Stop posting random clips. Build startup life reels that convert.",
+      "score": 0.77,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T09:31:35.426Z"
+    }
+  ],
+  "generatedScripts": [
+    {
+      "id": "273524e3-f2f1-4b2e-9256-d6fd7386dc8a",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "hook_id": "e5347695-e4dc-4bd3-ad29-98379156de99",
+      "title": "Sync  startup life reel",
+      "script_text": "The startup life trick Founder, keeps missing Start with the pain point, show the product in action, explain the shift, and close with a direct invitation.",
+      "cta_text": "Download app",
+      "status": "used",
+      "created_at": "2026-06-15T09:31:35.432Z"
+    }
+  ],
+  "reels": [
+    {
+      "id": "a961fa0f-015a-405c-b5fb-1c8de3155675",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "script_id": null,
+      "title": "reel reel",
+      "status": "queued",
+      "output_url": null,
+      "output_duration_ms": null,
+      "render_metadata": null,
+      "created_at": "2026-06-15T09:22:32.844Z",
+      "updated_at": "2026-06-15T09:22:32.844Z"
+    },
+    {
+      "id": "03801a22-94e3-4f8f-baed-34e935215290",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "script_id": "273524e3-f2f1-4b2e-9256-d6fd7386dc8a",
+      "title": "reel reel",
+      "status": "completed",
+      "output_url": "/api/renders/03801a22-94e3-4f8f-baed-34e935215290",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Sync  startup life reel",
+        "projectName": "Sync ",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Download app",
+        "outputMode": "reel",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "The startup life trick Founder, keeps missing",
+            "durationInFrames": 121,
+            "assetType": "image",
+            "layout": "split-right",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 1 · Angle",
+            "captionVariant": "stack",
+            "motion": "push",
+            "transition": "slide-up"
+          },
+          {
+            "index": 1,
+            "text": "Show the product solving startup life quickly with real screens.",
+            "durationInFrames": 126,
+            "assetType": "image",
+            "layout": "cover",
+            "accentColor": "#a78bfa",
+            "eyebrow": "Scene 2 · Proof",
+            "captionVariant": "banner",
+            "motion": "drift",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 2,
+            "text": "Close with a benefit-driven CTA that matches Sync .",
+            "durationInFrames": 134,
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#38bdf8",
+            "eyebrow": "Scene 3 · Context",
+            "captionVariant": "stack",
+            "motion": "parallax",
+            "transition": "slide-up"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/apps/web/data/renders/03801a22-94e3-4f8f-baed-34e935215290.mp4",
+        "fileSizeBytes": 519506
+      },
+      "created_at": "2026-06-15T09:15:10.506Z",
+      "updated_at": "2026-06-15T09:33:55.991Z"
+    },
+    {
+      "id": "c7dafc17-2cdf-4d55-8529-2a7a1ee6a769",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "script_id": null,
+      "title": "reel reel",
+      "status": "queued",
+      "output_url": null,
+      "output_duration_ms": null,
+      "render_metadata": null,
+      "created_at": "2026-06-15T09:11:37.146Z",
+      "updated_at": "2026-06-15T09:11:37.146Z"
+    }
+  ],
+  "renderJobs": [
+    {
+      "id": "c9b3776a-de56-4b6c-86f8-3d3503dc893a",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "reel_id": "a961fa0f-015a-405c-b5fb-1c8de3155675",
+      "provider": "local-render-worker",
+      "status": "queued",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": null,
+      "error_message": null,
+      "started_at": null,
+      "completed_at": null,
+      "created_at": "2026-06-15T09:22:32.853Z",
+      "updated_at": "2026-06-15T09:22:32.853Z"
+    },
+    {
+      "id": "51eeafe6-0a82-49b4-b6b8-0654ba64f795",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "reel_id": "03801a22-94e3-4f8f-baed-34e935215290",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/03801a22-94e3-4f8f-baed-34e935215290",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/apps/web/data/renders/03801a22-94e3-4f8f-baed-34e935215290.mp4",
+        "fileSizeBytes": 519506
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T09:31:35.399Z",
+      "completed_at": "2026-06-15T09:33:56.000Z",
+      "created_at": "2026-06-15T09:15:10.518Z",
+      "updated_at": "2026-06-15T09:33:56.002Z"
+    },
+    {
+      "id": "9de02e0f-e2e0-42fe-a41d-d2d5e8f07756",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "reel_id": "c7dafc17-2cdf-4d55-8529-2a7a1ee6a769",
+      "provider": "local-render-worker",
+      "status": "queued",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": null,
+      "error_message": null,
+      "started_at": null,
+      "completed_at": null,
+      "created_at": "2026-06-15T09:11:37.159Z",
+      "updated_at": "2026-06-15T09:11:37.159Z"
+    }
+  ],
+  "aiMemory": [
+    {
+      "id": "217fd354-6db8-41db-88be-4513ff4fd9a0",
+      "project_id": "32ddb63b-bf0e-4165-95e2-d32cfb57389d",
+      "memory_type": "hook_preference",
+      "key": "top-hook:startup life",
+      "value": {
+        "hook": "The startup life trick Founder, keeps missing",
+        "cta": "Download app"
+      },
+      "confidence": 0.84,
+      "updated_at": "2026-06-15T09:33:56.010Z"
+    }
+  ]
+}

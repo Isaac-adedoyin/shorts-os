@@ -112,7 +112,9 @@ function resolveWorkspaceRoot() {
 
 const workspaceRoot = resolveWorkspaceRoot();
 const generatedDir = process.env.DATA_DIR
-  ? path.resolve(process.env.DATA_DIR)
+  ? path.isAbsolute(process.env.DATA_DIR)
+    ? process.env.DATA_DIR
+    : path.resolve(workspaceRoot, process.env.DATA_DIR)
   : path.join(workspaceRoot, ".generated");
 const dbPath = path.join(generatedDir, "workspace.json");
 const assetsDir = path.join(generatedDir, "assets");

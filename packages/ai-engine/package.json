@@ -4,8 +4,7 @@
   "main": "src/index.ts",
   "types": "src/index.ts",
   "dependencies": {
-    "@shorts/shared": "*",
-    "openai": "^4.103.0"
+    "@google/generative-ai": "^0.24.1",
+    "@shorts/shared": "*"
   }
 }
-

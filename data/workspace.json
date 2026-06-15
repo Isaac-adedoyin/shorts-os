@@ -1,0 +1,1713 @@
+{
+  "projects": [
+    {
+      "id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "owner_id": "11111111-1111-1111-1111-111111111111",
+      "name": "Sync Sage",
+      "description": "I sell premium high class vehicles (cars), Mercedes, Honda, Toyota, Lexus ..",
+      "niche": "Ai productivity",
+      "target_audience": "Costumer",
+      "brand_tone": "Optimistic",
+      "cta_preferences": [
+        "Join waitlist"
+      ],
+      "slug": "sync-sage",
+      "created_at": "2026-06-15T13:45:25.695Z",
+      "updated_at": "2026-06-15T13:45:25.695Z"
+    },
+    {
+      "id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "owner_id": "11111111-1111-1111-1111-111111111111",
+      "name": "Sync ",
+      "description": "So i have an automobile deport and i sell cars and other vehicles \nnow i need a video to advertise my automobile company and the type of cars i sell \ni sell mercedes, Honda, toyota, lexus ",
+      "niche": "AI bot",
+      "target_audience": "creators",
+      "brand_tone": "Sharp",
+      "cta_preferences": [
+        "Download app"
+      ],
+      "slug": "sync",
+      "created_at": "2026-06-15T09:41:15.968Z",
+      "updated_at": "2026-06-15T12:41:41.553Z"
+    }
+  ],
+  "assetCategories": [
+    {
+      "id": "e5285b0c-b757-4104-95c1-7b89a417ec12",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "name": "Screenshots",
+      "slug": "screenshots",
+      "system_key": "screenshots",
+      "sort_order": 1,
+      "created_at": "2026-06-15T09:41:15.968Z"
+    },
+    {
+      "id": "964b3aa1-80d6-47cf-9d52-365a26d81d2b",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "name": "Videos",
+      "slug": "videos",
+      "system_key": "videos",
+      "sort_order": 2,
+      "created_at": "2026-06-15T09:41:15.968Z"
+    },
+    {
+      "id": "df07fc42-f57e-4e5d-a33b-2dec34053167",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "name": "Branding",
+      "slug": "branding",
+      "system_key": "branding",
+      "sort_order": 3,
+      "created_at": "2026-06-15T09:41:15.968Z"
+    },
+    {
+      "id": "dccabc50-59c5-49af-92f5-0488bb40624d",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "name": "Creator Assets",
+      "slug": "creator-assets",
+      "system_key": "creator_assets",
+      "sort_order": 4,
+      "created_at": "2026-06-15T09:41:15.968Z"
+    },
+    {
+      "id": "0e191db9-f70c-473a-b6f8-011e23d91837",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "name": "Marketing Assets",
+      "slug": "marketing-assets",
+      "system_key": "marketing_assets",
+      "sort_order": 5,
+      "created_at": "2026-06-15T09:41:15.968Z"
+    },
+    {
+      "id": "9e0d4708-21e2-4e2a-8dc1-247cea527b1c",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "name": "Screenshots",
+      "slug": "screenshots",
+      "system_key": "screenshots",
+      "sort_order": 1,
+      "created_at": "2026-06-15T13:45:25.695Z"
+    },
+    {
+      "id": "857cb193-1d67-4071-8009-d502545a6af3",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "name": "Videos",
+      "slug": "videos",
+      "system_key": "videos",
+      "sort_order": 2,
+      "created_at": "2026-06-15T13:45:25.695Z"
+    },
+    {
+      "id": "186037c4-86d8-4b5c-81a3-7381a6cc9e49",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "name": "Branding",
+      "slug": "branding",
+      "system_key": "branding",
+      "sort_order": 3,
+      "created_at": "2026-06-15T13:45:25.695Z"
+    },
+    {
+      "id": "5d77bb81-5738-4ff4-aca7-42a2be0f4f5e",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "name": "Creator Assets",
+      "slug": "creator-assets",
+      "system_key": "creator_assets",
+      "sort_order": 4,
+      "created_at": "2026-06-15T13:45:25.695Z"
+    },
+    {
+      "id": "03370da4-5889-482f-a27a-ab47f1bfc9ed",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "name": "Marketing Assets",
+      "slug": "marketing-assets",
+      "system_key": "marketing_assets",
+      "sort_order": 5,
+      "created_at": "2026-06-15T13:45:25.695Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "2bc40eff-4e87-4c73-b348-bfcec0485f10",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "category_id": null,
+      "uploaded_by": "11111111-1111-1111-1111-111111111111",
+      "name": "wallpaperflare.com_wallpaper.jpg",
+      "storage_path": "/home/ifeoluwa/shorts-os/data/assets/2bc40eff-4e87-4c73-b348-bfcec0485f10.jpg",
+      "public_url": "http://localhost:3000/api/assets/2bc40eff-4e87-4c73-b348-bfcec0485f10",
+      "mime_type": "image/jpeg",
+      "file_size_bytes": 48904,
+      "width": 1238,
+      "height": 696,
+      "duration_ms": null,
+      "kind": "image",
+      "source_type": "upload",
+      "processing_status": "ready",
+      "ai_tags": [],
+      "metadata": {
+        "uploadSource": "dashboard",
+        "thumbnail": "http://localhost:3000/api/assets/2bc40eff-4e87-4c73-b348-bfcec0485f10"
+      },
+      "created_at": "2026-06-15T12:38:57.431Z"
+    }
+  ],
+  "hooks": [
+    {
+      "id": "e66daa26-4685-474e-a5fd-8af986a3f604",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "The AI tools trick Costumer keeps missing",
+      "score": 0.84,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T14:24:41.868Z"
+    },
+    {
+      "id": "acb71079-a213-46e4-8ed7-1a9c4a850348",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "This is how Sync Sage makes ai tools feel effortless",
+      "score": 0.8,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T14:24:41.868Z"
+    },
+    {
+      "id": "52b101f5-ffe8-4c9c-987d-2f0acfdf29bc",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "Stop posting random clips. Build ai tools reels that convert.",
+      "score": 0.77,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T14:24:41.868Z"
+    },
+    {
+      "id": "e8e4a7bc-a1d8-4be8-990c-12c3dfbb2254",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "The Cars  trick Costumer keeps missing",
+      "score": 0.84,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T14:17:27.258Z"
+    },
+    {
+      "id": "5bb96380-7ee0-4f0a-a9a9-c6316f734cdf",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "This is how Sync Sage makes cars  feel effortless",
+      "score": 0.8,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T14:17:27.258Z"
+    },
+    {
+      "id": "9402b2d0-4022-468d-8da5-ad911180d7a2",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "Stop posting random clips. Build cars  reels that convert.",
+      "score": 0.77,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T14:17:27.258Z"
+    },
+    {
+      "id": "e5c68c92-20f7-4fd9-8d8c-2274423c4abf",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "Stop driving your daily schedule with the handbrake on. Try this AI trick.",
+      "score": 9.2,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:47:30.120Z"
+    },
+    {
+      "id": "19192ed0-efe6-42c3-817a-d4e2aa209389",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "I'm a valet, and the happiest Tesla drivers actually automate their entire day.",
+      "score": 9.5,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:47:30.120Z"
+    },
+    {
+      "id": "e30535b8-fa6c-43b1-a1cb-42cf7791cf88",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "content": "How we went from bumper-to-bumper burnout to cruise control in one afternoon.",
+      "score": 9.4,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:47:30.120Z"
+    },
+    {
+      "id": "72b8f488-d83b-4ea6-b454-24caeea16f8c",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Stop editing manually. You're trying to race a Ferrari with the handbrake on.",
+      "score": 9.6,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:37:32.641Z"
+    },
+    {
+      "id": "d14c68ee-1f77-493b-a7d6-590d225df4c7",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "I’m a creator. Here’s why your manual editing is killing your channel’s horsepower.",
+      "score": 9.3,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:37:32.641Z"
+    },
+    {
+      "id": "1a0980a5-9ae0-43a8-b017-faad486e1b20",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "How we shifted our content engine from first gear to 10M views in weeks.",
+      "score": 9.5,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:37:32.641Z"
+    },
+    {
+      "id": "3b7c3348-9d6c-4980-aa65-680ae68e919a",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "The Cars  trick creators keeps missing",
+      "score": 0.84,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:12:36.926Z"
+    },
+    {
+      "id": "22544945-44ba-47ce-90dd-65450da015f3",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "This is how Sync  makes cars  feel effortless",
+      "score": 0.8,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:12:36.926Z"
+    },
+    {
+      "id": "37256c51-b2d9-4bae-8546-4e08e59593e5",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Stop posting random clips. Build cars  reels that convert.",
+      "score": 0.77,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T13:12:36.926Z"
+    },
+    {
+      "id": "ad7f0770-2dc4-4091-9d3c-250ddfd201cf",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "We spent 6 months building an AI bot for creators, and then a single DM made us delete half our code.",
+      "score": 9.1,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:47:02.799Z"
+    },
+    {
+      "id": "41402777-65b0-4953-8cd0-512769f10d71",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "As a creator, you're expected to be the CEO, editor, actor, and community manager. Honestly, it’s a trap.",
+      "score": 8.9,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:47:02.799Z"
+    },
+    {
+      "id": "3714754e-b729-4fc9-be1a-1cf97663edb8",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Here’s how we trained an AI bot to mimic a creator’s tone without sounding like a soulless robot.",
+      "score": 9,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:47:02.799Z"
+    },
+    {
+      "id": "f9283d25-15b8-4ebd-b02b-6b5ccaa3af70",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "It was 3 AM, our server crashed, and 500 creators were spamming our inbox. This is the story of Sync.",
+      "score": 9.3,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:47:02.799Z"
+    },
+    {
+      "id": "2955d91b-74b2-4bdf-b462-c931b9b3a5a2",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "I watched my favorite creator burn out in real-time. That’s the exact day we started building Sync.",
+      "score": 9.2,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:47:02.799Z"
+    },
+    {
+      "id": "575e0cc9-a889-47c1-8197-ab3ec50479c9",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "My co-founder said we could build a multi-million dollar AI bot in a weekend. It's week 12, and we live on energy drinks.",
+      "score": 8.8,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:47:02.799Z"
+    },
+    {
+      "id": "a539dd03-a6de-4179-b4ed-7ab1dd4ae795",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "We’re competing with Silicon Valley giants from a 1-bedroom apartment, and our AI bot is actually winning.",
+      "score": 9.4,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:47:02.799Z"
+    },
+    {
+      "id": "e9d54541-20ff-4f81-bd71-1f2a209a4144",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "I let an AI bot roast my comments for 24 hours. Now my audience likes the bot more than me.",
+      "score": 9.4,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:44:03.454Z"
+    },
+    {
+      "id": "2349d975-1e66-404e-8079-8d73c372ddb4",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Tell me you're a burnt-out creator without telling me you've been staring at a timeline rendering for six hours.",
+      "score": 8.9,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:44:03.454Z"
+    },
+    {
+      "id": "f08c218b-f619-4bf1-8daf-67ae12b22089",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "How to lazy-engineer your way to 1 million views using this one specific AI loophole.",
+      "score": 9.1,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:44:03.454Z"
+    },
+    {
+      "id": "02b5e813-e0c7-4bf4-99b2-81ea4c0572c6",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "My sponsor threatened to sue me because I forgot to post, but my AI bot literally saved my bank account.",
+      "score": 9.5,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:44:03.454Z"
+    },
+    {
+      "id": "8733e806-6e6c-44b7-9148-72b4cf6f033d",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "My self-worth shouldn't depend on the algorithm, but since it does, I let an AI handle my emotional damage.",
+      "score": 9.2,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:44:03.454Z"
+    },
+    {
+      "id": "b74b9a12-27f1-46f7-8abd-c17f23639c8f",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "I outsourced my entire creator personality to an AI bot, and honestly? It's a much better person than I am.",
+      "score": 9.7,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:44:03.454Z"
+    },
+    {
+      "id": "87f9010a-2e5f-4db9-b65c-05628c20cec8",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "While you're waking up at 4 AM to 'grind,' I'm sleeping in because my AI bot did all my distribution while I was dreaming.",
+      "score": 9,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:44:03.454Z"
+    },
+    {
+      "id": "76b004c9-5d83-4c40-aa4a-c88e894c3999",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Your creator business is a Ferrari, but you're putting cheap regular gas in the tank. Stop wasting horsepower.",
+      "score": 9.1,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:42:11.378Z"
+    },
+    {
+      "id": "a3541c74-935b-44c6-b814-8ae96bb3c9f4",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Being a creator right now feels like being stuck in bumper-to-bumper traffic while watching everyone else fly past in the express lane.",
+      "score": 8.5,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:42:11.378Z"
+    },
+    {
+      "id": "18d44820-8138-402a-8df0-b9f4bfd6ea49",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Formula 1 drivers don't manually shift gears to win. Here is how to automate your content engine using Sync.",
+      "score": 8.9,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:42:11.378Z"
+    },
+    {
+      "id": "460a7c46-5210-437c-b836-bfd72f275786",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "I was redlining my engine trying to edit 10 videos a week in a beat-up Honda, until I swapped the motor for Sync.",
+      "score": 9.3,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:42:11.378Z"
+    },
+    {
+      "id": "406371b4-e843-4aee-809f-8a3c9cfdb55e",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "You're redlining your brain trying to keep up with the algorithm, and eventually, you're going to crash.",
+      "score": 8.7,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:42:11.378Z"
+    },
+    {
+      "id": "83799689-eeee-49c4-9af8-3cce9108e149",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Ignoring this AI bot is like putting duct tape over the check engine light and hoping for the best.",
+      "score": 9,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:42:11.378Z"
+    },
+    {
+      "id": "c4839d5d-b7d9-46c4-8783-30faceac8426",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "We didn't just build an AI bot; we built a V12 engine for creators who want to outrun the competition.",
+      "score": 8.8,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:42:11.378Z"
+    },
+    {
+      "id": "160de9a8-d7d8-4ddf-9d3d-b32588ce742c",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "I fired my entire editing team and replaced them with an AI bot named Sync. Here’s why I’m not rehiring them.",
+      "score": 9.6,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:33:41.858Z"
+    },
+    {
+      "id": "8d38ba65-2854-49d2-ae62-93149fa379cb",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "POV: You’ve been staring at the same 3-second video clip for three hours because manual editing is a psychological trap.",
+      "score": 9.1,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:33:41.858Z"
+    },
+    {
+      "id": "a498f940-b36c-4a87-82a8-49bd76f9815b",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Here is the exact setup I use to automate 90% of my video production so I can finally go touch grass.",
+      "score": 8.9,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:33:41.858Z"
+    },
+    {
+      "id": "65682db0-d890-4db7-bd9b-25458b880fed",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "My last video took 12 hours to edit and got 200 views. I let Sync edit this one in 12 seconds, and it’s already viral.",
+      "score": 9.7,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:33:41.858Z"
+    },
+    {
+      "id": "1bc6e1b4-9359-45e3-a4ad-3130d5859336",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "If you are on the verge of a content-creation breakdown because of the algorithm, you don't need a break—you need a bot.",
+      "score": 9.3,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:33:41.858Z"
+    },
+    {
+      "id": "d05ef6bb-3c90-4303-9ec4-5469de2fdf52",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "I’m physically too lazy to be a successful content creator, so I forced this AI bot to do the hard work for me.",
+      "score": 9.5,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:33:41.858Z"
+    },
+    {
+      "id": "d1a7cb8c-0ef1-4292-89b6-da3753788075",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "How to pump out 30 highly-edited videos a day without looking like a sleep-deprived Victorian child.",
+      "score": 9.4,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:33:41.858Z"
+    },
+    {
+      "id": "b389f77a-68c6-4f5b-ad51-a3ee2e7a7f05",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "The startup life trick creators keeps missing",
+      "score": 0.84,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:21:24.419Z"
+    },
+    {
+      "id": "d9380ce6-8ac5-468c-b9d0-6f6e2bf71c3c",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "This is how Sync  makes startup life feel effortless",
+      "score": 0.8,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:21:24.419Z"
+    },
+    {
+      "id": "84b2e778-c209-48c5-af00-98ad9382213c",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "content": "Stop posting random clips. Build startup life reels that convert.",
+      "score": 0.77,
+      "source": "ai",
+      "status": "generated",
+      "created_at": "2026-06-15T12:21:24.419Z"
+    }
+  ],
+  "generatedScripts": [
+    {
+      "id": "75456bd2-8cef-40f1-817f-d1f778236dae",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "hook_id": "e66daa26-4685-474e-a5fd-8af986a3f604",
+      "title": "Sync Sage AI tools reel",
+      "script_text": "The AI tools trick Costumer keeps missing. This is a problem we solve every day at Sync Sage. Let's change how you handle ai tools.",
+      "cta_text": "Join waitlist",
+      "status": "used",
+      "created_at": "2026-06-15T14:25:36.129Z"
+    },
+    {
+      "id": "2e58aeaf-79c8-4bf2-b777-743dbb231e05",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "hook_id": "e8e4a7bc-a1d8-4be8-990c-12c3dfbb2254",
+      "title": "Sync Sage Cars  reel",
+      "script_text": "The Cars  trick Costumer keeps missing. This is a problem we solve every day at Sync Sage. Let's change how you handle cars .",
+      "cta_text": "Join waitlist",
+      "status": "used",
+      "created_at": "2026-06-15T14:17:28.162Z"
+    },
+    {
+      "id": "b247ba27-a55d-41e2-8ef6-34045143fda1",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "hook_id": "e5c68c92-20f7-4fd9-8d8c-2274423c4abf",
+      "title": "Stop Driving on E",
+      "script_text": "Stop driving your daily schedule with the handbrake on. Try this simple AI trick instead. You're wasting hours planning your week manually. Sync Sage automatically organizes your entire calendar. It shifts your productivity into top gear. Get Sync Sage today and drive your day faster.",
+      "cta_text": "Comment 'SPEED' and I'll DM you the waitlist link.",
+      "status": "used",
+      "created_at": "2026-06-15T13:48:39.763Z"
+    },
+    {
+      "id": "857f4c4e-a965-4a3b-b541-6a0d7720fbcd",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "hook_id": "72b8f488-d83b-4ea6-b454-24caeea16f8c",
+      "title": "Stop Racing with the Handbrake On",
+      "script_text": "Stop editing manually. You're trying to race a Ferrari with the handbrake on. You waste hours trimming clips and aligning audio manually. That's like trying to tune an engine with a butter knife. Sync automates your entire editing process in one click. It instantly matches your video clips to the beat. You'll get a polished edit before your coffee gets cold. Stop burning daylight. Click the link and try Sync for free.",
+      "cta_text": "Hit the link in my bio to grab Sync.",
+      "status": "used",
+      "created_at": "2026-06-15T13:38:50.074Z"
+    },
+    {
+      "id": "44f9dd69-4252-449e-a0ab-cf1e34d6c168",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "hook_id": "3b7c3348-9d6c-4980-aa65-680ae68e919a",
+      "title": "Sync  Cars  reel",
+      "script_text": "The Cars  trick creators keeps missing. This is a problem we solve every day at Sync . Let's change how you handle cars .",
+      "cta_text": "Download app",
+      "status": "used",
+      "created_at": "2026-06-15T13:13:59.161Z"
+    },
+    {
+      "id": "68a82a34-1b42-4e33-8ac5-5815602220ad",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "hook_id": "ad7f0770-2dc4-4091-9d3c-250ddfd201cf",
+      "title": "Sync  startup life reel",
+      "script_text": "We spent 6 months building an AI bot for creators, and then a single DM made us delete half our code. Start with the pain point, show the product in action, explain the shift, and close with a direct invitation.",
+      "cta_text": "Download the Sync app today to start creating smarter.",
+      "status": "used",
+      "created_at": "2026-06-15T12:47:24.688Z"
+    },
+    {
+      "id": "7044b0b1-a723-499c-90c4-2afdd605e032",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "hook_id": "e9d54541-20ff-4f81-bd71-1f2a209a4144",
+      "title": "My AI Assistant Is Funnier Than Me",
+      "script_text": "[Hook]\nI let an AI bot roast my comments for 24 hours. Now my audience likes the bot more than me.\n\n[Body]\nI hooked up Sync to handle my comment section while I slept. Big mistake. \nSomeone commented: \"Your transitions are mid.\" \nSync replied: \"At least they exist, unlike your upload schedule.\"\n\nOuch. It didn't stop there. \nMy actual video got 2,000 likes. The bot's reply? 15,000 likes. \n\nNow my comment section is just people begging to get roasted. They literally think the AI is me, but with a personality.\n\n[Outro]\nIf you want engagement that actually cooks your followers, try Sync. Just... maybe dial back the sass level. Link in bio.",
+      "cta_text": "Download the Sync app today to supercharge your comment section!",
+      "status": "used",
+      "created_at": "2026-06-15T12:44:22.246Z"
+    },
+    {
+      "id": "f5fdf463-1848-4b03-b487-ceef4ed3e093",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "hook_id": "76b004c9-5d83-4c40-aa4a-c88e894c3999",
+      "title": "Sync  Cars reel",
+      "script_text": "Your creator business is a Ferrari, but you're putting cheap regular gas in the tank. Stop wasting horsepower. Start with the pain point, show the product in action, explain the shift, and close with a direct invitation.",
+      "cta_text": "Stop wasting horsepower—download the Sync app now.",
+      "status": "used",
+      "created_at": "2026-06-15T12:42:36.819Z"
+    },
+    {
+      "id": "b63fff06-601f-4dc0-b4c4-f37434ad2faa",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "hook_id": "160de9a8-d7d8-4ddf-9d3d-b32588ce742c",
+      "title": "Why I Fired My Editing Team",
+      "script_text": "I fired my entire editing team and replaced them with an AI bot named Sync. Here’s why I’m not rehiring them. First off, Sync doesn't text me at 3 AM saying, 'Bro, Premiere crashed and I lost the render.' I drag in 4 hours of raw footage, click one button, and boom—perfect multi-cam cuts, synced to the beat, in three seconds. Sync also doesn't charge me 'rush fees' or ask for equity in my TikTok channel. Sorry guys, but the robot doesn't complain about my bad lighting. Stop babysitting your editors. Go to Sync and get your life back.",
+      "cta_text": "Download the Sync app now and get your life back.",
+      "status": "used",
+      "created_at": "2026-06-15T12:33:56.890Z"
+    },
+    {
+      "id": "ca96a5a2-453d-4322-a277-bcd2ee36fcbb",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "hook_id": "b389f77a-68c6-4f5b-ad51-a3ee2e7a7f05",
+      "title": "Sync  startup life reel",
+      "script_text": "The startup life trick creators keeps missing Start with the pain point, show the product in action, explain the shift, and close with a direct invitation.",
+      "cta_text": "Download app",
+      "status": "used",
+      "created_at": "2026-06-15T12:21:24.423Z"
+    }
+  ],
+  "reels": [
+    {
+      "id": "6c6beb04-c834-4c94-94da-32a1587fe757",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "script_id": "75456bd2-8cef-40f1-817f-d1f778236dae",
+      "title": "reel reel",
+      "status": "completed",
+      "output_url": "/api/renders/6c6beb04-c834-4c94-94da-32a1587fe757",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Sync Sage AI tools reel",
+        "projectName": "Sync Sage",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Join waitlist",
+        "outputMode": "reel",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "The AI tools trick Costumer keeps missing",
+            "durationInFrames": 121,
+            "layout": "split-right",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 1 · Signal",
+            "captionVariant": "banner",
+            "motion": "drift",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 1,
+            "text": "Most people struggle with ai tools, but it doesn't have to be hard.",
+            "durationInFrames": 129,
+            "layout": "split-left",
+            "accentColor": "#f59e0b",
+            "eyebrow": "Scene 2 · Hook",
+            "captionVariant": "banner",
+            "motion": "drift",
+            "transition": "fade"
+          },
+          {
+            "index": 2,
+            "text": "With Sync Sage, we've built the ultimate solution for Costumer.",
+            "durationInFrames": 127,
+            "layout": "split-left",
+            "accentColor": "#a78bfa",
+            "eyebrow": "Scene 3 · Context",
+            "captionVariant": "stack",
+            "motion": "push",
+            "transition": "fade"
+          },
+          {
+            "index": 3,
+            "text": "Click the link to get started today.",
+            "durationInFrames": 124,
+            "layout": "split-left",
+            "accentColor": "#38bdf8",
+            "eyebrow": "Scene 4 · Shift",
+            "captionVariant": "banner",
+            "motion": "push",
+            "transition": "zoom-in"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/6c6beb04-c834-4c94-94da-32a1587fe757.mp4",
+        "fileSizeBytes": 586773
+      },
+      "created_at": "2026-06-15T14:24:01.916Z",
+      "updated_at": "2026-06-15T14:27:45.627Z"
+    },
+    {
+      "id": "9d19a15a-eb3a-49a3-ac6d-2bb034622216",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "script_id": "2e58aeaf-79c8-4bf2-b777-743dbb231e05",
+      "title": "Cars  reel",
+      "status": "completed",
+      "output_url": "/api/renders/9d19a15a-eb3a-49a3-ac6d-2bb034622216",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Sync Sage Cars  reel",
+        "projectName": "Sync Sage",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Join waitlist",
+        "outputMode": "reel",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "The Cars  trick Costumer keeps missing",
+            "durationInFrames": 115,
+            "layout": "split-right",
+            "accentColor": "#38bdf8",
+            "eyebrow": "Scene 1 · Hook",
+            "captionVariant": "stack",
+            "motion": "push",
+            "transition": "fade"
+          },
+          {
+            "index": 1,
+            "text": "Most people struggle with cars , but it doesn't have to be hard.",
+            "durationInFrames": 133,
+            "layout": "split-left",
+            "accentColor": "#a78bfa",
+            "eyebrow": "Scene 2 · Angle",
+            "captionVariant": "stack",
+            "motion": "push",
+            "transition": "slide-up"
+          },
+          {
+            "index": 2,
+            "text": "With Sync Sage, we've built the ultimate solution for Costumer.",
+            "durationInFrames": 126,
+            "layout": "cover",
+            "accentColor": "#38bdf8",
+            "eyebrow": "Scene 3 · Context",
+            "captionVariant": "quote",
+            "motion": "push",
+            "transition": "fade"
+          },
+          {
+            "index": 3,
+            "text": "Click the link to get started today.",
+            "durationInFrames": 112,
+            "layout": "focus-card",
+            "accentColor": "#fb7185",
+            "eyebrow": "Scene 4 · Signal",
+            "captionVariant": "quote",
+            "motion": "drift",
+            "transition": "slide-up"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/9d19a15a-eb3a-49a3-ac6d-2bb034622216.mp4",
+        "fileSizeBytes": 582134
+      },
+      "created_at": "2026-06-15T14:17:00.920Z",
+      "updated_at": "2026-06-15T14:20:42.236Z"
+    },
+    {
+      "id": "0a183ea0-7e5d-4ff9-bac8-0b7ac00aee40",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "script_id": "b247ba27-a55d-41e2-8ef6-34045143fda1",
+      "title": "Cars  reel",
+      "status": "completed",
+      "output_url": "/api/renders/0a183ea0-7e5d-4ff9-bac8-0b7ac00aee40",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Stop Driving on E",
+        "projectName": "Sync Sage",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Comment 'SPEED' and I'll DM you the waitlist link.",
+        "outputMode": "reel",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "Stop driving your daily schedule with the handbrake on.",
+            "durationInFrames": 141,
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#a78bfa",
+            "eyebrow": "Scene 1 · Proof",
+            "captionVariant": "stack",
+            "motion": "push",
+            "transition": "slide-up"
+          },
+          {
+            "index": 1,
+            "text": "Try this simple AI trick instead.",
+            "durationInFrames": 102,
+            "assetType": "image",
+            "layout": "cover",
+            "accentColor": "#f59e0b",
+            "eyebrow": "Scene 2 · Proof",
+            "captionVariant": "stack",
+            "motion": "drift",
+            "transition": "fade"
+          },
+          {
+            "index": 2,
+            "text": "You're wasting hours planning your week manually.",
+            "durationInFrames": 114,
+            "assetType": "image",
+            "layout": "focus-card",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 3 · Shift",
+            "captionVariant": "stack",
+            "motion": "drift",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 3,
+            "text": "Sync Sage automatically organizes your entire calendar.",
+            "durationInFrames": 115,
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 4 · Signal",
+            "captionVariant": "stack",
+            "motion": "drift",
+            "transition": "fade"
+          },
+          {
+            "index": 4,
+            "text": "It shifts your productivity into top gear.",
+            "durationInFrames": 118,
+            "assetType": "image",
+            "layout": "cover",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 5 · Context",
+            "captionVariant": "banner",
+            "motion": "parallax",
+            "transition": "fade"
+          },
+          {
+            "index": 5,
+            "text": "Get Sync Sage today and drive your day faster.",
+            "durationInFrames": 118,
+            "assetType": "image",
+            "layout": "split-right",
+            "accentColor": "#f59e0b",
+            "eyebrow": "Scene 6 · Angle",
+            "captionVariant": "quote",
+            "motion": "parallax",
+            "transition": "slide-up"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/0a183ea0-7e5d-4ff9-bac8-0b7ac00aee40.mp4",
+        "fileSizeBytes": 569119
+      },
+      "created_at": "2026-06-15T13:47:10.968Z",
+      "updated_at": "2026-06-15T13:50:52.193Z"
+    },
+    {
+      "id": "60aff8ad-3a35-43e1-bf4e-0e1c7c932ada",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": "857f4c4e-a965-4a3b-b541-6a0d7720fbcd",
+      "title": "Cars reel",
+      "status": "completed",
+      "output_url": "/api/renders/60aff8ad-3a35-43e1-bf4e-0e1c7c932ada",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Stop Racing with the Handbrake On",
+        "projectName": "Sync ",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Hit the link in my bio to grab Sync.",
+        "outputMode": "reel",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "Stop editing manually. You're trying to race a Ferrari with the handbrake on.",
+            "durationInFrames": 144,
+            "assetUrl": "http://localhost:3000/api/assets/2bc40eff-4e87-4c73-b348-bfcec0485f10",
+            "assetType": "image",
+            "layout": "split-right",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 1 · Shift",
+            "captionVariant": "stack",
+            "motion": "push",
+            "transition": "slide-up"
+          },
+          {
+            "index": 1,
+            "text": "You waste hours trimming clips and aligning audio manually.",
+            "durationInFrames": 121,
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 2 · Context",
+            "captionVariant": "stack",
+            "motion": "push",
+            "transition": "fade"
+          },
+          {
+            "index": 2,
+            "text": "That's like trying to tune an engine with a butter knife.",
+            "durationInFrames": 135,
+            "assetType": "image",
+            "layout": "focus-card",
+            "accentColor": "#38bdf8",
+            "eyebrow": "Scene 3 · Shift",
+            "captionVariant": "banner",
+            "motion": "push",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 3,
+            "text": "Sync automates your entire editing process in one click.",
+            "durationInFrames": 108,
+            "assetType": "image",
+            "layout": "split-right",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 4 · Hook",
+            "captionVariant": "quote",
+            "motion": "push",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 4,
+            "text": "It instantly matches your video clips to the beat.",
+            "durationInFrames": 128,
+            "assetType": "image",
+            "layout": "focus-card",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 5 · Context",
+            "captionVariant": "quote",
+            "motion": "drift",
+            "transition": "fade"
+          },
+          {
+            "index": 5,
+            "text": "You'll get a polished edit before your coffee gets cold.",
+            "durationInFrames": 128,
+            "assetType": "image",
+            "layout": "split-right",
+            "accentColor": "#a78bfa",
+            "eyebrow": "Scene 6 · Hook",
+            "captionVariant": "stack",
+            "motion": "drift",
+            "transition": "slide-up"
+          },
+          {
+            "index": 6,
+            "text": "Stop burning daylight. Click the link and try Sync for free.",
+            "durationInFrames": 134,
+            "assetType": "image",
+            "layout": "split-right",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 7 · Signal",
+            "captionVariant": "quote",
+            "motion": "parallax",
+            "transition": "fade"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/60aff8ad-3a35-43e1-bf4e-0e1c7c932ada.mp4",
+        "fileSizeBytes": 755578
+      },
+      "created_at": "2026-06-15T13:37:02.932Z",
+      "updated_at": "2026-06-15T13:40:25.052Z"
+    },
+    {
+      "id": "f6a5fd66-4a2b-418b-a081-e7fdbc7e77e3",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": "44f9dd69-4252-449e-a0ab-cf1e34d6c168",
+      "title": "Cars  reel",
+      "status": "completed",
+      "output_url": "/api/renders/f6a5fd66-4a2b-418b-a081-e7fdbc7e77e3",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Sync  Cars  reel",
+        "projectName": "Sync ",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Download app",
+        "outputMode": "reel",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "The Cars  trick creators keeps missing",
+            "durationInFrames": 127,
+            "assetUrl": "http://localhost:3000/api/assets/2bc40eff-4e87-4c73-b348-bfcec0485f10",
+            "assetType": "image",
+            "layout": "cover",
+            "accentColor": "#f59e0b",
+            "eyebrow": "Scene 1 · Shift",
+            "captionVariant": "quote",
+            "motion": "push",
+            "transition": "slide-up"
+          },
+          {
+            "index": 1,
+            "text": "Most people struggle with cars , but it doesn't have to be hard.",
+            "durationInFrames": 122,
+            "assetType": "image",
+            "layout": "cover",
+            "accentColor": "#38bdf8",
+            "eyebrow": "Scene 2 · Signal",
+            "captionVariant": "stack",
+            "motion": "parallax",
+            "transition": "slide-up"
+          },
+          {
+            "index": 2,
+            "text": "With Sync , we've built the ultimate solution for creators.",
+            "durationInFrames": 136,
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#38bdf8",
+            "eyebrow": "Scene 3 · Signal",
+            "captionVariant": "stack",
+            "motion": "parallax",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 3,
+            "text": "Click the link to get started today.",
+            "durationInFrames": 117,
+            "assetType": "image",
+            "layout": "split-right",
+            "accentColor": "#fb7185",
+            "eyebrow": "Scene 4 · Signal",
+            "captionVariant": "stack",
+            "motion": "drift",
+            "transition": "zoom-in"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/f6a5fd66-4a2b-418b-a081-e7fdbc7e77e3.mp4",
+        "fileSizeBytes": 595827
+      },
+      "created_at": "2026-06-15T13:12:01.764Z",
+      "updated_at": "2026-06-15T13:15:28.225Z"
+    },
+    {
+      "id": "f85182c8-e5eb-440f-9927-12e5a4418205",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": "68a82a34-1b42-4e33-8ac5-5815602220ad",
+      "title": "reel reel",
+      "status": "completed",
+      "output_url": "/api/renders/f85182c8-e5eb-440f-9927-12e5a4418205",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Sync  startup life reel",
+        "projectName": "Sync ",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Download the Sync app today to start creating smarter.",
+        "outputMode": "reel",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "We spent 6 months building an AI bot for creators, and then a single DM made us delete half our code.",
+            "durationInFrames": 144,
+            "assetUrl": "http://localhost:3000/api/assets/2bc40eff-4e87-4c73-b348-bfcec0485f10",
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 1 · Shift",
+            "captionVariant": "quote",
+            "motion": "drift",
+            "transition": "slide-up"
+          },
+          {
+            "index": 1,
+            "text": "Show the product solving startup life quickly with real screens.",
+            "durationInFrames": 123,
+            "assetType": "image",
+            "layout": "focus-card",
+            "accentColor": "#f59e0b",
+            "eyebrow": "Scene 2 · Proof",
+            "captionVariant": "quote",
+            "motion": "parallax",
+            "transition": "slide-up"
+          },
+          {
+            "index": 2,
+            "text": "Close with a benefit-driven CTA that matches Sync .",
+            "durationInFrames": 130,
+            "assetType": "image",
+            "layout": "cover",
+            "accentColor": "#fb7185",
+            "eyebrow": "Scene 3 · Context",
+            "captionVariant": "banner",
+            "motion": "drift",
+            "transition": "zoom-in"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/f85182c8-e5eb-440f-9927-12e5a4418205.mp4",
+        "fileSizeBytes": 671217
+      },
+      "created_at": "2026-06-15T12:46:52.069Z",
+      "updated_at": "2026-06-15T12:49:06.247Z"
+    },
+    {
+      "id": "0046c195-6fb9-4532-bf30-6b233785c778",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": null,
+      "title": "reel reel",
+      "status": "failed",
+      "output_url": null,
+      "output_duration_ms": null,
+      "render_metadata": null,
+      "created_at": "2026-06-15T12:43:51.887Z",
+      "updated_at": "2026-06-15T12:44:44.260Z"
+    },
+    {
+      "id": "29164415-8803-4b4e-9cf8-e99260e36563",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": null,
+      "title": "Cars reel",
+      "status": "failed",
+      "output_url": null,
+      "output_duration_ms": null,
+      "render_metadata": null,
+      "created_at": "2026-06-15T12:42:00.264Z",
+      "updated_at": "2026-06-15T12:42:56.963Z"
+    },
+    {
+      "id": "39833d32-cac5-4997-9a12-1c953b69fa2d",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": "b63fff06-601f-4dc0-b4c4-f37434ad2faa",
+      "title": "video reel",
+      "status": "completed",
+      "output_url": "/api/renders/39833d32-cac5-4997-9a12-1c953b69fa2d",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Why I Fired My Editing Team",
+        "projectName": "Sync ",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Download the Sync app now and get your life back.",
+        "outputMode": "video",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "Scene 1 (0:00-0:04): [Fast Zoom In] Creator looks deadpan into the camera, holding a coffee mug. Dramatic pause. High energy delivery. Text on screen: 'REPLACED BY AI'.",
+            "durationInFrames": 188,
+            "assetType": "image",
+            "layout": "split-right",
+            "accentColor": "#38bdf8",
+            "eyebrow": "Sequence 1 · Signal",
+            "captionVariant": "banner",
+            "motion": "drift",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 1,
+            "text": "Scene 2 (0:04-0:08): [Fast Cut] Creator wearing a slouchy beanie, acting as the lazy editor, staring blankly at a frozen computer screen. Text bubble appears: 'Render failed at 99%'.",
+            "durationInFrames": 188,
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#34d399",
+            "eyebrow": "Sequence 2 · Angle",
+            "captionVariant": "stack",
+            "motion": "parallax",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 2,
+            "text": "Scene 3 (0:08-0:12): [Whip Pan to Screen] Crisp, high-speed B-roll of the Sync UI. Cursor clicks one button. A chaotic, messy timeline instantly snaps into perfectly organized, color-coded clips.",
+            "durationInFrames": 188,
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#34d399",
+            "eyebrow": "Sequence 3 · Hook",
+            "captionVariant": "banner",
+            "motion": "drift",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 3,
+            "text": "Scene 4 (0:12-0:16): [Quick Cuts] Creator counting imaginary money, smiling. Fast cut back to the 'lazy editor' character looking shocked and holding an empty tip jar.",
+            "durationInFrames": 188,
+            "assetType": "image",
+            "layout": "focus-card",
+            "accentColor": "#34d399",
+            "eyebrow": "Sequence 4 · Proof",
+            "captionVariant": "banner",
+            "motion": "push",
+            "transition": "zoom-in"
+          },
+          {
+            "index": 4,
+            "text": "Scene 5 (0:16-0:20): [Close-up to Zoom Out] Creator slaps the laptop shut with a satisfying click. Direct, sharp eye contact. Text on screen: 'Sync.com - Edit Smarter'.",
+            "durationInFrames": 188,
+            "assetType": "image",
+            "layout": "focus-card",
+            "accentColor": "#fb7185",
+            "eyebrow": "Sequence 5 · Context",
+            "captionVariant": "quote",
+            "motion": "push",
+            "transition": "fade"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/39833d32-cac5-4997-9a12-1c953b69fa2d.mp4",
+        "fileSizeBytes": 1187822
+      },
+      "created_at": "2026-06-15T12:33:32.403Z",
+      "updated_at": "2026-06-15T12:35:30.677Z"
+    },
+    {
+      "id": "991f0c8d-d88a-4e73-b555-44865fd8404f",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": "ca96a5a2-453d-4322-a277-bcd2ee36fcbb",
+      "title": "reel reel",
+      "status": "completed",
+      "output_url": "/api/renders/991f0c8d-d88a-4e73-b555-44865fd8404f",
+      "output_duration_ms": 15000,
+      "render_metadata": {
+        "title": "Sync  startup life reel",
+        "projectName": "Sync ",
+        "subtitleStyle": {
+          "primaryColor": "#f8fafc",
+          "accentColor": "#38bdf8"
+        },
+        "cta": "Download app",
+        "outputMode": "reel",
+        "scenes": [
+          {
+            "index": 0,
+            "text": "The startup life trick creators keeps missing",
+            "durationInFrames": 116,
+            "assetType": "image",
+            "layout": "split-left",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 1 · Hook",
+            "captionVariant": "quote",
+            "motion": "push",
+            "transition": "slide-up"
+          },
+          {
+            "index": 1,
+            "text": "Show the product solving startup life quickly with real screens.",
+            "durationInFrames": 123,
+            "assetType": "image",
+            "layout": "cover",
+            "accentColor": "#34d399",
+            "eyebrow": "Scene 2 · Context",
+            "captionVariant": "quote",
+            "motion": "drift",
+            "transition": "slide-up"
+          },
+          {
+            "index": 2,
+            "text": "Close with a benefit-driven CTA that matches Sync .",
+            "durationInFrames": 140,
+            "assetType": "image",
+            "layout": "cover",
+            "accentColor": "#fb7185",
+            "eyebrow": "Scene 3 · Signal",
+            "captionVariant": "banner",
+            "motion": "push",
+            "transition": "fade"
+          }
+        ],
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/991f0c8d-d88a-4e73-b555-44865fd8404f.mp4",
+        "fileSizeBytes": 444627
+      },
+      "created_at": "2026-06-15T12:21:23.669Z",
+      "updated_at": "2026-06-15T12:22:59.574Z"
+    },
+    {
+      "id": "855bb188-ad4e-439f-ae19-dc118530a937",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": null,
+      "title": "reel reel",
+      "status": "failed",
+      "output_url": null,
+      "output_duration_ms": null,
+      "render_metadata": null,
+      "created_at": "2026-06-15T09:44:22.632Z",
+      "updated_at": "2026-06-15T09:44:32.974Z"
+    },
+    {
+      "id": "06706b83-548b-4bc6-8f4e-a066fd993dab",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": null,
+      "title": "reel reel",
+      "status": "failed",
+      "output_url": null,
+      "output_duration_ms": null,
+      "render_metadata": null,
+      "created_at": "2026-06-15T09:43:40.293Z",
+      "updated_at": "2026-06-15T09:43:50.255Z"
+    },
+    {
+      "id": "3bfaf25e-a55b-408a-b909-d6ca1581c8b0",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "script_id": null,
+      "title": "reel reel",
+      "status": "queued",
+      "output_url": null,
+      "output_duration_ms": null,
+      "render_metadata": null,
+      "created_at": "2026-06-15T09:42:04.976Z",
+      "updated_at": "2026-06-15T09:42:04.976Z"
+    }
+  ],
+  "renderJobs": [
+    {
+      "id": "1ee9bf53-081a-4066-9468-2d7e22757e01",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "reel_id": "6c6beb04-c834-4c94-94da-32a1587fe757",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/6c6beb04-c834-4c94-94da-32a1587fe757",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/6c6beb04-c834-4c94-94da-32a1587fe757.mp4",
+        "fileSizeBytes": 586773
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T14:24:03.002Z",
+      "completed_at": "2026-06-15T14:27:45.634Z",
+      "created_at": "2026-06-15T14:24:01.937Z",
+      "updated_at": "2026-06-15T14:27:45.637Z"
+    },
+    {
+      "id": "3d067068-3c0d-4721-854d-565ad2beceb7",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "reel_id": "9d19a15a-eb3a-49a3-ac6d-2bb034622216",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "Cars ",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/9d19a15a-eb3a-49a3-ac6d-2bb034622216",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/9d19a15a-eb3a-49a3-ac6d-2bb034622216.mp4",
+        "fileSizeBytes": 582134
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T14:17:10.771Z",
+      "completed_at": "2026-06-15T14:20:42.253Z",
+      "created_at": "2026-06-15T14:17:00.956Z",
+      "updated_at": "2026-06-15T14:20:42.255Z"
+    },
+    {
+      "id": "e3bde439-7de4-4a3a-a55f-416420b2b90c",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "reel_id": "0a183ea0-7e5d-4ff9-bac8-0b7ac00aee40",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "Cars ",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/0a183ea0-7e5d-4ff9-bac8-0b7ac00aee40",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/0a183ea0-7e5d-4ff9-bac8-0b7ac00aee40.mp4",
+        "fileSizeBytes": 569119
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T13:47:12.693Z",
+      "completed_at": "2026-06-15T13:50:52.203Z",
+      "created_at": "2026-06-15T13:47:10.979Z",
+      "updated_at": "2026-06-15T13:50:52.204Z"
+    },
+    {
+      "id": "bc4fe48e-620a-488f-97f2-599e3b67f6ac",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "60aff8ad-3a35-43e1-bf4e-0e1c7c932ada",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "Cars",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/60aff8ad-3a35-43e1-bf4e-0e1c7c932ada",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/60aff8ad-3a35-43e1-bf4e-0e1c7c932ada.mp4",
+        "fileSizeBytes": 755578
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T13:37:04.333Z",
+      "completed_at": "2026-06-15T13:40:25.055Z",
+      "created_at": "2026-06-15T13:37:02.941Z",
+      "updated_at": "2026-06-15T13:40:25.055Z"
+    },
+    {
+      "id": "3a0187fe-56c2-4857-8097-2d3fac1b5eaf",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "f6a5fd66-4a2b-418b-a081-e7fdbc7e77e3",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "Cars ",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/f6a5fd66-4a2b-418b-a081-e7fdbc7e77e3",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/f6a5fd66-4a2b-418b-a081-e7fdbc7e77e3.mp4",
+        "fileSizeBytes": 595827
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T13:12:02.480Z",
+      "completed_at": "2026-06-15T13:15:28.231Z",
+      "created_at": "2026-06-15T13:12:01.770Z",
+      "updated_at": "2026-06-15T13:15:28.231Z"
+    },
+    {
+      "id": "a508c219-96f6-4fe9-bf27-75ec12e05487",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "f85182c8-e5eb-440f-9927-12e5a4418205",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/f85182c8-e5eb-440f-9927-12e5a4418205",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/f85182c8-e5eb-440f-9927-12e5a4418205.mp4",
+        "fileSizeBytes": 671217
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T12:46:53.931Z",
+      "completed_at": "2026-06-15T12:49:06.252Z",
+      "created_at": "2026-06-15T12:46:52.091Z",
+      "updated_at": "2026-06-15T12:49:06.252Z"
+    },
+    {
+      "id": "2ef5cb18-083f-4c07-aa13-371771f833dd",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "0046c195-6fb9-4532-bf30-6b233785c778",
+      "provider": "local-render-worker",
+      "status": "failed",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": null,
+      "error_message": "Error: Error loading image with src: http://localhost:3000/api/assets/2bc40eff-4e87-4c73-b348-bfcec0485f10",
+      "started_at": "2026-06-15T12:43:52.740Z",
+      "completed_at": "2026-06-15T12:44:44.279Z",
+      "created_at": "2026-06-15T12:43:51.893Z",
+      "updated_at": "2026-06-15T12:44:44.284Z"
+    },
+    {
+      "id": "8457130a-c66f-4839-b3f5-d9c903fb4f93",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "29164415-8803-4b4e-9cf8-e99260e36563",
+      "provider": "local-render-worker",
+      "status": "failed",
+      "input_payload": {
+        "angle": "Cars",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": null,
+      "error_message": "Error: Error loading image with src: http://localhost:3000/api/assets/2bc40eff-4e87-4c73-b348-bfcec0485f10",
+      "started_at": "2026-06-15T12:42:01.069Z",
+      "completed_at": "2026-06-15T12:42:56.972Z",
+      "created_at": "2026-06-15T12:42:00.271Z",
+      "updated_at": "2026-06-15T12:42:56.973Z"
+    },
+    {
+      "id": "381fc6ab-dfad-40ec-9492-24c86f6f4ca1",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "39833d32-cac5-4997-9a12-1c953b69fa2d",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "video"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/39833d32-cac5-4997-9a12-1c953b69fa2d",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/39833d32-cac5-4997-9a12-1c953b69fa2d.mp4",
+        "fileSizeBytes": 1187822
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T12:33:33.219Z",
+      "completed_at": "2026-06-15T12:35:30.680Z",
+      "created_at": "2026-06-15T12:33:32.413Z",
+      "updated_at": "2026-06-15T12:35:30.681Z"
+    },
+    {
+      "id": "6c23d411-fda4-42ef-b684-02bd0caa66be",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "991f0c8d-d88a-4e73-b555-44865fd8404f",
+      "provider": "local-render-worker",
+      "status": "completed",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": {
+        "outputUrl": "/api/renders/991f0c8d-d88a-4e73-b555-44865fd8404f",
+        "localOutputPath": "/home/ifeoluwa/shorts-os/data/renders/991f0c8d-d88a-4e73-b555-44865fd8404f.mp4",
+        "fileSizeBytes": 444627
+      },
+      "error_message": null,
+      "started_at": "2026-06-15T12:21:24.413Z",
+      "completed_at": "2026-06-15T12:22:59.580Z",
+      "created_at": "2026-06-15T12:21:23.675Z",
+      "updated_at": "2026-06-15T12:22:59.581Z"
+    },
+    {
+      "id": "e1444029-7851-4a9c-b851-567dd7564d7a",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "855bb188-ad4e-439f-ae19-dc118530a937",
+      "provider": "local-render-worker",
+      "status": "failed",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": null,
+      "error_message": "429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+      "started_at": "2026-06-15T09:44:24.166Z",
+      "completed_at": "2026-06-15T09:44:32.987Z",
+      "created_at": "2026-06-15T09:44:22.651Z",
+      "updated_at": "2026-06-15T09:44:32.993Z"
+    },
+    {
+      "id": "e986237b-6ae3-4624-99f0-5f66c89c040d",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "06706b83-548b-4bc6-8f4e-a066fd993dab",
+      "provider": "local-render-worker",
+      "status": "failed",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": null,
+      "error_message": "401 Incorrect API key provided: API - sk**************************************************************************************************************************************************************5WkA. You can find your API key at https://platform.openai.com/account/api-keys.",
+      "started_at": "2026-06-15T09:43:43.472Z",
+      "completed_at": "2026-06-15T09:43:50.260Z",
+      "created_at": "2026-06-15T09:43:40.403Z",
+      "updated_at": "2026-06-15T09:43:50.263Z"
+    },
+    {
+      "id": "d567a24e-6d75-48d4-a243-9e01af5501ae",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "reel_id": "3bfaf25e-a55b-408a-b909-d6ca1581c8b0",
+      "provider": "local-render-worker",
+      "status": "queued",
+      "input_payload": {
+        "angle": "",
+        "templateKey": "saas_promo",
+        "requestedBy": "11111111-1111-1111-1111-111111111111",
+        "outputMode": "reel"
+      },
+      "output_payload": null,
+      "error_message": null,
+      "started_at": null,
+      "completed_at": null,
+      "created_at": "2026-06-15T09:42:04.999Z",
+      "updated_at": "2026-06-15T09:42:04.999Z"
+    }
+  ],
+  "aiMemory": [
+    {
+      "id": "bd30c4e8-8fb7-4f9a-a66d-1c11e9729446",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "memory_type": "hook_preference",
+      "key": "top-hook:startup life",
+      "value": {
+        "hook": "We spent 6 months building an AI bot for creators, and then a single DM made us delete half our code.",
+        "cta": "Download the Sync app today to start creating smarter."
+      },
+      "confidence": 9.1,
+      "updated_at": "2026-06-15T12:49:06.256Z"
+    },
+    {
+      "id": "bf79f3bb-6607-4121-845a-e1aa3cd4db1f",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "memory_type": "hook_preference",
+      "key": "top-hook:funny",
+      "value": {
+        "hook": "I fired my entire editing team and replaced them with an AI bot named Sync. Here’s why I’m not rehiring them.",
+        "cta": "Download the Sync app now and get your life back."
+      },
+      "confidence": 9.6,
+      "updated_at": "2026-06-15T12:35:30.683Z"
+    },
+    {
+      "id": "4eacbab7-e22b-4efa-b9ef-729cfb430225",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "memory_type": "hook_preference",
+      "key": "top-hook:cars ",
+      "value": {
+        "hook": "The Cars  trick creators keeps missing",
+        "cta": "Download app"
+      },
+      "confidence": 0.84,
+      "updated_at": "2026-06-15T13:15:28.233Z"
+    },
+    {
+      "id": "6b3cf642-1995-466c-bf10-6bcd67080d15",
+      "project_id": "1bc66e80-2e09-44b1-a8ce-fcfb30562ddf",
+      "memory_type": "hook_preference",
+      "key": "top-hook:cars",
+      "value": {
+        "hook": "Stop editing manually. You're trying to race a Ferrari with the handbrake on.",
+        "cta": "Hit the link in my bio to grab Sync."
+      },
+      "confidence": 9.6,
+      "updated_at": "2026-06-15T13:40:25.058Z"
+    },
+    {
+      "id": "4efd2994-2318-4d24-997c-c5a1bbf80ce2",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "memory_type": "hook_preference",
+      "key": "top-hook:cars ",
+      "value": {
+        "hook": "The Cars  trick Costumer keeps missing",
+        "cta": "Join waitlist"
+      },
+      "confidence": 0.84,
+      "updated_at": "2026-06-15T14:20:42.263Z"
+    },
+    {
+      "id": "e42a2911-c775-40dd-8987-c234642e81b1",
+      "project_id": "4c58263f-74d7-4a8e-b27e-6a186e98d8f0",
+      "memory_type": "hook_preference",
+      "key": "top-hook:ai tools",
+      "value": {
+        "hook": "The AI tools trick Costumer keeps missing",
+        "cta": "Join waitlist"
+      },
+      "confidence": 0.84,
+      "updated_at": "2026-06-15T14:27:45.643Z"
+    }
+  ]
+}
